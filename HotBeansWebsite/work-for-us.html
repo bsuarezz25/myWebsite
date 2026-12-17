@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hot Beans - Work For Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.svg" alt="Hot Beans logo" class="logo">
+    <div class="banner">
+      <h1>The Hot Beans</h1>
+      <p>Hot Beans Web &copy; 2026</p>
+    </div>
+  </header>
+  <nav><a href="index.html">Home</a><a href="company-profile.html">Company Profile</a><a href="employees.html">Employees</a><a href="vacancies.html">Current Vacancies</a><a href="work-for-us.html" class="active" aria-current="page">Work For Us!</a><a href="useful-links.html">Useful Links</a></nav>
+  <main>
+    <section class="card">
+      <h2>Work For The Hot Beans Company</h2>
+      <p>Please complete the application form. Fields marked * are required.</p>
+      <form id="apply">
+        <label>* First name <input type="text" name="first" required></label>
+        <label>* Last name <input type="text" name="last" required></label>
+        <fieldset>
+          <legend>* Are you a UK resident?</legend>
+          <label class="inline"><input type="radio" name="uk" value="yes" required> Yes</label>
+          <label class="inline"><input type="radio" name="uk" value="no"> No</label>
+        </fieldset>
+        <label>* Telephone number <input type="tel" name="phone" pattern="[0-9 +]{7,20}" required></label>
+        <label>* Job you are applying for <select name="job" id="job"><option>Junior Web Developer</option><option>Senior Web Developer</option><option>Cyber Security Solutions Architect</option><option>Business Analyst</option></select></label>
+        <label>Any other information to support your application <textarea name="info" rows="4"></textarea></label>
+        <button type="submit">Apply Now</button>
+        <p id="done" role="status"></p>
+      </form>
+    </section>
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>
